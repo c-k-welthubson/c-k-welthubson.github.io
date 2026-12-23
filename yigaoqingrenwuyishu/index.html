@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高清人物艺术照_艺术写真拍摄风格指南_人像摄影工作室</title>
+<meta name="description" content="高清人物艺术照品牌官网，提供艺术写真拍摄风格解析、高清人像摄影服务介绍、拍摄流程与客片鉴赏，帮助你找到适合的高清人物艺术照风格。">
+<meta name="keywords" content="高清人物艺术照,艺术写真拍摄,人像摄影工作室,高清人像">
+<meta name="theme-color" content="#1f2a44">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "高清人物艺术照",
+  "description": "专注高清人物艺术照拍摄的品牌官网，提供艺术写真风格解析、拍摄流程与人像摄影服务介绍。",
+  "url": "https://www.example.com/",
+  "slogan": "以光影记录真实与美",
+  "areaServed": "中国",
+  "datePublished": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --primary:#1f2a44;
+  --primary-2:#2e3f66;
+  --accent:#c9a227;
+  --accent-2:#e8c766;
+  --bg:#f4f6fa;
+  --bg-alt:#e9edf5;
+  --card:#ffffff;
+  --text:#1b2233;
+  --muted:#5a6478;
+  --line:#d7deea;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,68,.10);
+  --shadow-hover:0 16px 40px rgba(31,42,68,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;font-weight:700}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--primary);
+}
+.logo-mark{
+  width:38px;height:38px;flex:none;border-radius:11px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2) 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--bg-alt);color:var(--primary)}
+.nav a.is-active{background:var(--primary);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 82% 8%,rgba(201,162,39,.20),transparent 62%),
+    linear-gradient(160deg,#1f2a44,#2e3f66 62%,#3a4a70);
+  color:#eef1f8;
+  padding:clamp(3rem,7vw,5.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:60vw;height:60vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.22),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);letter-spacing:.01em}
+.hero h1 span{color:var(--accent-2)}
+.hero p{color:#c7cfe0;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.97rem;
+  border:1.5px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#1b1f2c}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,162,39,.4)}
+.btn-ghost{border-color:rgba(238,241,248,.55);color:#eef1f8}
+.btn-ghost:hover{background:rgba(238,241,248,.12);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.35)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);color:var(--primary);
+  padding:.45rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  border-top:1px solid rgba(238,241,248,.2);padding-top:1.2rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--accent-2)}
+.hero-stats span{font-size:.85rem;color:#b6c0d6}
+
+/* 通用段落 */
+section{padding:clamp(2.8rem,6vw,4.4rem) 0}
+.section-head{max-width:48rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);background:rgba(201,162,39,.12);padding:.32rem .8rem;border-radius:999px;
+  margin-bottom:.8rem;
+}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.1rem);color:var(--primary)}
+.section-head p{color:var(--muted);margin:0}
+.bg-alt{background:var(--bg-alt)}
+
+/* 风格网格 */
+.style-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card-media{overflow:hidden;aspect-ratio:16/11;background:var(--bg-alt)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;color:var(--primary);margin:0}
+.card-body p{font-size:.93rem;color:var(--muted);margin:0}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.tag{font-size:.75rem;color:var(--primary-2);background:var(--bg-alt);padding:.2rem .6rem;border-radius:999px}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;color:var(--muted);border-radius:999px;padding:.32rem .75rem;
+  font-size:.82rem;cursor:pointer;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--primary)}
+.like-btn[aria-pressed="true"]{background:rgba(201,162,39,.16);border-color:var(--accent);color:#7a5c05;font-weight:700}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip.is-active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700}
+.empty-tip{display:none;color:var(--muted);padding:1rem;background:#fff;border:1px solid var(--line);border-radius:12px}
+
+/* 流程 */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-weight:800;color:var(--accent);font-size:.9rem;letter-spacing:.1em;
+}
+.step h3{font-size:1rem;margin:.5rem 0 .4rem;color:var(--primary)}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* 资讯 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.2rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.news-item img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;height:100%}
+.news-item h3{font-size:1.03rem;color:var(--primary);margin:0 0 .35rem}
+.news-item p{font-size:.92rem;color:var(--muted);margin:0}
+.news-meta{font-size:.78rem;color:#8a94a8;margin-bottom:.35rem}
+
+/* 问答 */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;box-shadow:var(--shadow);
+}
+.faq summary{cursor:pointer;font-weight:700;color:var(--primary);font-size:1rem;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 .2rem;color:var(--muted);font-size:.93rem}
+
+/* 行动区 */
+.cta{
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:#eef1f8;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 22px 50px rgba(31,42,68,.28);
+}
+.cta h2{color:#fff;font-size:clamp(1.4rem,3vw,2rem)}
+.cta p{color:#c7cfe0;margin:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.counter-box{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:16px;padding:1.2rem;text-align:center;
+}
+.counter-box strong{display:block;font-size:2.2rem;color:var(--accent-2);line-height:1.1}
+.counter-box span{font-size:.85rem;color:#c7cfe0}
+
+/* 联系表单 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.88rem;font-weight:700;color:var(--primary);margin-bottom:.35rem}
+.field input,.field select,.field textarea{
+  width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.95rem;background:#fbfcfe;color:var(--text);
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--primary-2);outline:none;box-shadow:0 0 0 3px rgba(46,63,102,.14)}
+.form-msg{display:none;margin-top:.8rem;padding:.7rem .9rem;border-radius:10px;font-size:.9rem;background:rgba(201,162,39,.14);color:#7a5c05;border:1px solid rgba(201,162,39,.4)}
+.form-msg.is-show{display:block}
+.contact-info li{padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.93rem;color:var(--muted)}
+.contact-info li strong{color:var(--primary)}
+
+/* 页脚 */
+.site-footer{background:#182035;color:#b6c0d6;padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h2,.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-links li{padding:.3rem 0;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8f9ab3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:all .3s;
+}
+.to-top.is-show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:var(--accent);color:#1b1f2c}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .style-grid{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 5vw 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.is-open{display:flex}
+  .nav a{padding:.75rem .4rem;border-radius:8px}
+  .style-grid{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/9}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="高清人物艺术照 首页">
+      <span class="logo-mark" aria-hidden="true">艺</span>
+      <span>高清人物艺术照</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#styles" class="is-active">风格流派</a>
+      <a href="#process">拍摄流程</a>
+      <a href="#insights">影像资讯</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">预约咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">人像摄影 · 光影美学</span>
+        <h1 id="hero-title">以高清人物艺术照<span>，留住每个人独有的光</span></h1>
+        <p>我们相信，一张好的高清人物艺术照不只是清晰，更是神态、质感与情绪的完整表达。从光线设计、造型沟通到后期精修，我们把每一次拍摄都当作一次关于“你”的叙事，让画面经得起放大、经得起时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#styles">浏览风格作品</a>
+          <a class="btn btn-ghost" href="#contact">预约拍摄咨询</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>人像摄影创作经验</span></div>
+          <div><strong>8600+</strong><span>组高清人物艺术作品</span></div>
+          <div><strong>4K</strong><span>超高清原片交付标准</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80" alt="自然光下的高清人物艺术照肖像，柔和侧光勾勒面部轮廓" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge">自然光棚拍 · 4K 精修</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 风格流派 -->
+  <section id="styles" class="bg-alt" aria-labelledby="styles-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">STYLE LIBRARY</span>
+        <h2 id="styles-title">高清人物艺术照的六种主流表达</h2>
+        <p>不同风格对应不同的光线语言、色彩关系与情绪基调。你可以按标签筛选，快速找到最接近心中想象的那一组高清人物艺术照。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="风格标签筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="light">自然光</button>
+        <button class="chip" data-filter="studio">棚拍</button>
+        <button class="chip" data-filter="color">色彩</button>
+        <button class="chip" data-filter="dark">暗调</button>
+        <button class="chip" data-filter="life">生活感</button>
+      </div>
+
+      <div class="style-grid" id="styleGrid">
+
+        <article class="card" data-tags="light life">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="窗边自然光高清人物艺术照，皮肤细节与发丝层次清晰" width="900" height="620" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>自然光肖像</h3>
+            <p>利用窗光与漫射光塑造柔和的明暗过渡，肤色通透、细节丰富，是高清人物艺术照中最耐看的一类。适合喜欢真实质感、希望呈现生活状态的人。</p>
+            <div class="tag-row"><span class="tag">自然光</span><span class="tag">生活感</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="18" aria-pressed="false">♡ 喜欢 <span>18</span></button>
+              <span class="tag">4K 交付</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="studio dark">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=900&q=80" alt="暗调棚拍高清人物艺术照，单灯侧逆光突出人物轮廓" width="900" height="620" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>暗调棚拍</h3>
+            <p>深色背景配合单灯轮廓光，把注意力完全收拢在人物面部与肢体线条上。暗调并非压抑，而是让高清人物艺术照拥有更强的戏剧张力与凝练气质。</p>
+            <div class="tag-row"><span class="tag">棚拍</span><span class="tag">暗调</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="24" aria-pressed="false">♡ 喜欢 <span>24</span></button>
+              <span class="tag">单灯布光</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="color studio">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=900&q=80" alt="撞色背景棚拍高清人物艺术照，色彩鲜艳的服装与妆容" width="900" height="620" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>色彩撞色</h3>
+            <p>以低饱和灰阶背景衬托高纯度服饰与妆容，形成明确的色彩秩序。这类高清人物艺术照视觉冲击强，适合做社交主页头图与个人品牌视觉。</p>
+            <div class="tag-row"><span class="tag">色彩</span><span class="tag">棚拍</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="31" aria-pressed="false">♡ 喜欢 <span>31</span></button>
+              <span class="tag">高饱和</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="light life">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=900&q=80" alt="户外逆光拍摄的高清人物艺术照，发丝边缘被夕阳照亮" width="900" height="620" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>户外逆光</h3>
+            <p>在日落前后四十分钟的“黄金时段”拍摄，逆光将发丝与衣物边缘勾出温暖的亮边。高清人物艺术照在逆光下最容易获得通透的空气感与情绪张力。</p>
+            <div class="tag-row"><span class="tag">自然光</span><span class="tag">生活感</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="27" aria-pressed="false">♡ 喜欢 <span>27</span></button>
+              <span class="tag">黄金时段</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="dark color studio">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=900&q=80" alt="深色背景下的高清人物艺术照，人物侧脸与硬朗光影对比" width="900" height="620" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>硬光戏剧</h3>
+            <p>用硬光源制造明确的投影与切面，让面部结构在明暗之间被“雕刻”出来。硬光戏剧风格的高清人物艺术照对皮肤质感与妆面细节要求最高。</p>
+            <div class="tag-row"><span class="tag">暗调</span><span class="tag">色彩</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="15" aria-pressed="false">♡ 喜欢 <span>15</span></button>
+              <span class="tag">硬光源</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="life light">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="室内生活场景中的高清人物艺术照，人物神态放松自然" width="900" height="620" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>生活叙事</h3>
+            <p>在真实的居住或工作场景中抓拍，允许环境元素进入画面。高清人物艺术照由此获得时间感与故事性，画面里的人不像在摆拍，而像正在生活。</p>
+            <div class="tag-row"><span class="tag">生活感</span><span class="tag">自然光</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="22" aria-pressed="false">♡ 喜欢 <span>22</span></button>
+              <span class="tag">场景实拍</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">该标签下暂时没有匹配的风格，换一个标签看看，或直接联系我们的顾问为你定制拍摄方案。</p>
+    </div>
+  </section>
+
+  <!-- 拍摄流程 -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">HOW WE WORK</span>
+        <h2 id="process-title">一次高清人物艺术照拍摄的完整流程</h2>
+        <p>清晰的流程能减少沟通成本，也让创作者与模特把精力集中在画面本身。以下四个阶段，是我们每组成片都会完整走完的路径。</p>
+      </div>
+      <div class="process">
+        <article class="step">
+          <h3>前期需求沟通</h3>
+          <p>确定拍摄用途（个人形象、纪念写真、作品集或社交展示），沟通偏好的高清人物艺术照风格、服装数量与拍摄时长，形成一页式拍摄方案。</p>
+        </article>
+        <article class="step">
+          <h3>造型与场景设计</h3>
+          <p>根据肤色、发型与气质匹配妆容与服饰；同步确认背景纸、道具与灯光布置方式，必要时提前做小样试拍，确保高清人物艺术照的色彩基调统一。</p>
+        </article>
+        <article class="step">
+          <h3>现场拍摄执行</h3>
+          <p>全程使用中画幅与全画幅双机位，配合监看屏实时确认神态与对焦。摄影师会用引导语帮助放松，而不是让模特僵硬地“看镜头”。</p>
+        </article>
+        <article class="step">
+          <h3>精修与交付</h3>
+          <p>按约定张数做高低频分区精修，保留皮肤真实纹理，输出 4K 长边高清人物艺术照成片，并提供适用于朋友圈、主页与打印的不同尺寸版本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像资讯 -->
+  <section id="insights" class="bg-alt" aria-labelledby="insights-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">INSIGHTS</span>
+        <h2 id="insights-title">关于高清人物艺术照的观察与经验</h2>
+        <p>我们把日常拍摄中的技术判断与审美讨论整理成短篇，帮助你在预约之前先了解，高清人物艺术照究竟“高清”在哪里。</p>
+      </div>
+      <div class="news-list">
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="摄影棚内布光调试的高清人物艺术照拍摄准备细节" width="600" height="450" loading="lazy">
+          <div>
+            <div class="news-meta">2026-11-26 · 技术解析</div>
+            <h3>高清人物艺术照的“高清”，首先是信息的完整</h3>
+            <p>很多人以为高清只是像素更高，其实更重要的是动态范围与细节保留。当高光区域不过曝、暗部仍有层次，一张高清人物艺术照才能在放大后依然看到皮肤的细腻纹理与眼神中的反光。我们在棚拍时会把灰卡与白平衡校准作为固定步骤，让后续调色不牺牲细节。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1523264939339-ca5495716a28?auto=format&fit=crop&w=600&q=80" alt="创作团队讨论高清人物艺术照的色调与构图" width="600" height="450" loading="lazy">
+          <div>
+            <div class="news-meta">2026-11-18 · 观点</div>
+            <h3>放松的人像，比完美的姿势更接近艺术</h3>
+            <p>高清人物艺术照最怕两件事：过度摆姿与过度修图。前者让画面失去呼吸感，后者抹去人的辨识度。我们更愿意在拍摄中保留几个“走神”的瞬间，那些不经意的目光与微小的表情变化，往往才是画面最有生命力的部分。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=600&q=80" alt="模特在自然光下完成高清人物艺术照试拍" width="600" height="450" loading="lazy">
+          <div>
+            <div class="news-meta">2026-11-09 · 风格观察</div>
+            <h3>素颜质感正在回到高清人物艺术照的主流视野</h3>
+            <p>近半年咨询中，提出“少修一点、保留皮肤质感”的需求明显增多。这股趋势与高清屏幕普及有关：观众更在意真实度，而不是磨皮后的光滑。我们在后期会保留毛孔与细小阴影，只做必要的瑕疵清理，让高清人物艺术照既有美感也有人味。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1521577352947-9bb58764b69a?auto=format&fit=crop&w=600&q=80" alt="拍摄现场设置反光板与测光表为高清人物艺术照做准备" width="600" height="450" loading="lazy">
+          <div>
+            <div class="news-meta">2026-10-30 · 拍摄笔记</div>
+            <h3>一次四十分钟的窗光拍摄可以拍出什么</h3>
+            <p>窗光的可利用窗口其实很短。我们把机位固定在距离窗户两米处，用白色反光板补足阴影侧，仅靠调整人物与窗户的角度，就完成了十二张不同气质的高清人物艺术照。光线的方向本身就是最有效的造型工具。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 问答 -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">预约高清人物艺术照之前，常被问到的几件事</h2>
+        <p>以下是过去半年咨询里出现频率最高的问题。如果没有覆盖到你的疑问，欢迎通过页面底部的表单继续提问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>高清人物艺术照需要提前多久预约？</summary>
+          <p>常规档期建议提前 7 至 10 天预约，节假日与毕业季等高峰时段建议提前 20 天以上。时间较紧的情况可以联系顾问查询当天可用的加急名额，我们会尽量协调。</p>
+        </details>
+        <details>
+          <summary>不会摆姿势，拍出来会不会很僵硬？</summary>
+          <p>这是我们最常被问到的问题。现场由摄影师主导引导，从简单的站位、手部动作开始逐步建立状态，也会先拍几张不看镜头的过渡帧。高清人物艺术照的拍摄过程更像聊天，而不是考试。</p>
+        </details>
+        <details>
+          <summary>可以自带服装和妆容师吗？</summary>
+          <p>完全可以。自带服装请提前告知面料与颜色，我们会调整背景和灯光搭配。自带妆容师的情况下，我们建议提前完成底妆，现场只做细节补整，以保证拍摄节奏。</p>
+        </details>
+        <details>
+          <summary>成片多久交付？会保留原片吗？</summary>
+          <p>常规交付周期为拍摄后 7 至 10 个工作日，精修张数较多的套系约 15 个工作日。原片在交付后保留 90 天，期间可申请一次补充选片。</p>
+        </details>
+        <details>
+          <summary>高清人物艺术照可以用于商业发布吗？</summary>
+          <p>需在预约时明确用途。个人社交平台的日常发布无需额外授权；用于广告、电商、出版物等商业场景的，我们会另行出具肖像使用授权说明，并按约定范围使用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行动区 -->
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">把想拍的那张高清人物艺术照，交给专业的团队完成</h2>
+          <p>告诉我们你想要的氛围、场景与使用方式，剩下的交给光线与经验。我们会先给出一页式方案，再决定是否见面聊。</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#contact">立即预约咨询</a>
+            <a class="btn btn-ghost" href="#styles">再看一遍风格</a>
+          </div>
+        </div>
+        <div class="counter-box">
+          <strong id="likeTotal">137</strong>
+          <span>本周风格作品的喜欢累计</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" class="bg-alt" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CONTACT</span>
+        <h2 id="contact-title">预约与咨询</h2>
+        <p>填写下方表单后，顾问会在工作时间内回复你关于档期、套系与拍摄建议的疑问。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form-card" id="bookingForm" novalidate>
+          <div class="field">
+            <label for="name">称呼</label>
+            <input type="text" id="name" name="name" placeholder="希望我们怎么称呼你" required>
+          </div>
+          <div class="field">
+            <label for="style">想拍的风格</label>
+            <select id="style" name="style">
+              <option>自然光肖像</option>
+              <option>暗调棚拍</option>
+              <option>色彩撞色</option>
+              <option>户外逆光</option>
+              <option>硬光戏剧</option>
+              <option>生活叙事</option>
+              <option>还没想好，想先聊聊</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="date">期望拍摄时间</label>
+            <input type="date" id="date" name="date" value="2026-12-03">
+          </div>
+          <div class="field">
+            <label for="note">补充说明</label>
+            <textarea id="note" name="note" placeholder="例如拍摄用途、人数、可到场时间段等"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交预约意向</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+
+        <div class="form-card">
+          <h3 style="color:var(--primary);font-size:1.05rem">拍摄与到访信息</h3>
+          <ul class="contact-info">
+            <li><strong>影棚地址：</strong>城市创意园区 3 号楼 2 层（预约制，到访前请确认时段）</li>
+            <li><strong>影棚时段：</strong>每日 09:30 — 19:00，最晚一场 16:00 开始</li>
+            <li><strong>咨询方式：</strong>页面表单提交后由顾问回电或留言确认</li>
+            <li><strong>套系内容：</strong>按场景数量、服装数量与精修张数组合计费</li>
+            <li><strong>交付标准：</strong>4K 长边高清人物艺术照成片，含社交尺寸版本</li>
+            <li><strong>改期规则：</strong>拍摄前 48 小时可免费改期一次</li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--muted)">如果你更想先看片再决定，可以先在页面中筛选喜欢的风格并点击“喜欢”，把编号告知顾问即可快速对齐方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>高清人物艺术照</h2>
+        <p style="font-size:.9rem">专注高清人物艺术照创作，以光线、造型与后期精修共同构成完整的人像表达，让每一张照片都经得起放大与回看。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#styles">风格作品</a></li>
+          <li><a href="#process">拍摄流程</a></li>
+          <li><a href="#insights">影像资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>拍摄主题</h3>
+        <ul class="footer-links">
+          <li>自然光人像与高清人物艺术照</li>
+          <li>暗调棚拍与硬光戏剧人像</li>
+          <li>色彩撞色与服饰造型</li>
+          <li>生活叙事与场景实拍</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 高清人物艺术照 · 保留所有权利</span>
+      <span>本页信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var y = window.scrollY + 140, current = null;
+    sections.forEach(function(sec){ if(sec.offsetTop <= y) current = sec; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#styleGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      var filter = chip.getAttribute('data-filter'), shown = 0;
+      cards.forEach(function(card){
+        var tags = (card.getAttribute('data-tags') || '').split(' ');
+        var ok = (filter === 'all') || tags.indexOf(filter) !== -1;
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞状态与总数 */
+  var likeTotal = document.getElementById('likeTotal');
+  function refreshTotal(){
+    var total = 0;
+    document.querySelectorAll('.like-btn').forEach(function(b){
+      total += parseInt(b.querySelector('span').textContent, 10) || 0;
+    });
+    likeTotal.textContent = total;
+  }
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      if(pressed){
+        span.textContent = base;
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '♡ 喜欢 ';
+      }else{
+        span.textContent = base + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '♥ 已喜欢 ';
+      }
+      refreshTotal();
+    });
+  });
+  refreshTotal();
+
+  /* 预约表单反馈 */
+  var form = document.getElementById('bookingForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var style = document.getElementById('style').value;
+    var date = document.getElementById('date').value;
+    if(!name){
+      msg.textContent = '请先填写称呼，方便顾问联系你。';
+      msg.classList.add('is-show');
+      document.getElementById('name').focus();
+      return;
+    }
+    msg.textContent = '已收到你的意向：' + name + '，风格为「' + style + '」，期望时间 ' + (date || '待定') + '。顾问会在工作时间内与你确认档期。';
+    msg.classList.add('is-show');
+    form.reset();
+    document.getElementById('date').value = '2026-12-03';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('is-show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
